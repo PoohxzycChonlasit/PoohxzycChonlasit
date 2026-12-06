@@ -1,24 +1,40 @@
-![PoohxzycChonlasit | Full-stack development, shaped by VFX and UX](./profile-banner.png)
+![PoohxzycChonlasit | Software Developer](./profile-banner.png)
 
-# PoohxzycChonlasit
+**Backend-leaning full-stack developer · Bangkok, Thailand**
 
-I'm a backend-leaning full-stack developer with a background in visual effects and UX. I'm currently building software for two kinds of decisions: whether a retail promotion protects margins, and which processes are using resources on a Windows PC.
+I build APIs and web tools that make it easier to enter, validate, and act on data. My background is in visual effects and UX.
 
-## What I'm building
+## Selected work
 
-| Project | What to look at |
-| :--- | :--- |
-| [**PRONEXIA**](https://github.com/PoohxzycChonlasit/PRONEXIA) | A retail pricing and promotion simulator. The worked example shows how a discount can reduce gross profit even when more units sell. **Status:** local MVP. |
-| [**ProcOrbit**](https://github.com/PoohxzycChonlasit/ProcOrbit) | A Windows-first process monitor. The Python version is a reference for the Rust/Tauri rebuild, which is still in development. **Status:** desktop prototype. |
+**[PRONEXIA](https://github.com/PoohxzycChonlasit/PRONEXIA#fashion-promotion-example-exact-math)** · Retail promotion simulator · Local MVP  
+Compare pricing scenarios and find how many units must sell to meet a profit target. In the [worked example](https://github.com/PoohxzycChonlasit/PRONEXIA#fashion-promotion-example-exact-math), a 10% discount lifts modeled revenue but cuts gross profit by THB 10,000.  
+`TypeScript` `Next.js` `NestJS`
 
-**Earlier work and learning:** [Expense API](https://github.com/PoohxzycChonlasit/Final_Expense_Backend) is an Express and Prisma backend from my full-stack training. [Python Quant Lab](https://github.com/PoohxzycChonlasit/pypxthon-learning-basic) is a Thai-language Python learning repository.
+**[FoodFighter](https://github.com/ratchanonnon1991-star/FoodFight)** · Team project  
+I contributed the Food Profile APIs and helped connect the forms for allergies and food preferences to the backend.  
+`Next.js` `NestJS` `Prisma` `PostgreSQL`
 
-## How I work with AI
+**[Expense API Foundation](https://github.com/PoohxzycChonlasit/Final_Expense_Backend)** · Individual project  
+Built registration, login, and protected user endpoints with input validation and database-backed accounts.  
+`Node.js` `Express` `JWT` `PostgreSQL`
 
-I use Codex, Claude Code and ChatGPT to compare approaches, implement scoped changes and debug. I define what needs to work, then review the Git diff, run tests and check logs before accepting a change. For example, PRONEXIA's verification script combines linting, type checks, a build, and unit, integration and end-to-end tests.
+**[ProcOrbit](https://github.com/PoohxzycChonlasit/ProcOrbit)** · Desktop prototype  
+Shows process resource usage in a Windows-first desktop tool. The Python monitor is the reference; the Rust/Tauri version is in development.  
+`Python` `Rust` `Tauri`
 
-## Stack and background
+## Core stack
 
-- **Web and data:** TypeScript, JavaScript, SQL, HTML/CSS; React, Next.js, Node.js, NestJS, Express, Prisma and PostgreSQL.
-- **Desktop and learning:** Python for desktop tooling and quant practice; Rust and Tauri for ProcOrbit. Earlier coursework: C++ with Unreal Engine 5.
-- **Before software:** Visual effects at Bangkok University, followed by work in 3D, graphics and video, and full-stack training at DevNest.
+<p>
+<img width="26" height="26" alt="TypeScript" title="TypeScript" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg">
+<img width="26" height="26" alt="JavaScript" title="JavaScript" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg">
+<img width="26" height="26" alt="Node.js" title="Node.js" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg">
+<img width="26" height="26" alt="NestJS" title="NestJS" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NestJS-Dark.svg">
+<img width="26" height="26" alt="Express" title="Express" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/ExpressJS-Dark.svg">
+<img width="26" height="26" alt="PostgreSQL" title="PostgreSQL" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg">
+<img width="26" height="26" alt="Prisma" title="Prisma" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Prisma.svg">
+<img width="26" height="26" alt="React" title="React" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg">
+<img width="26" height="26" alt="Next.js" title="Next.js" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NextJS-Dark.svg">
+<img width="26" height="26" alt="Git" title="Git" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg">
+</p>
+
+TypeScript, JavaScript, Node.js, NestJS, Express, PostgreSQL, Prisma, React, Next.js, Git.
