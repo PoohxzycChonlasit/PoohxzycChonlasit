@@ -19,8 +19,12 @@ Built registration, login, and protected user endpoints with input validation an
 `Node.js` `Express` `JWT` `PostgreSQL`
 
 **[ProcOrbit](https://github.com/PoohxzycChonlasit/ProcOrbit)** · Desktop prototype  
-Shows process resource usage in a Windows-first desktop tool. The Python monitor is the reference; the Rust/Tauri version is in development.  
+Windows-first process monitor. The Python/Qt implementation is the behavioral reference; the Rust/Tauri preview uses fixture data and is not a native release.  
 `Python` `Rust` `Tauri`
+
+## Development workflow
+
+I use AI tools such as Codex and Claude Code to help scope and implement changes, then review the Git diff and check the result with tests and logs.
 
 ## Core stack
 
